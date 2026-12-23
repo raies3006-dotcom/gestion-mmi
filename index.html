@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gestion Logistique MMI</title>
+<!-- GITHUB -->
+<meta name="description" content="Suivi du zingage et de la galvanisation de Moderne Metal International.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#152A35">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/icone-180.png">
+<!-- /GITHUB -->
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="hors">
+<div id="connexion"></div>
+<div id="cadre">
+  <aside id="barre">
+    <a id="marque" href="#/tableau" aria-label="Gestion logistique MMI, tableau de bord"></a>
+    <nav id="menu" aria-label="Modules"></nav>
+  </aside>
+  <div id="voile"></div>
+  <div id="colonne">
+    <header id="haut">
+      <button type="button" id="ouvrir-menu" class="b-ic" aria-label="Ouvrir le menu"></button>
+      <div id="recherche" role="search"><input type="search" placeholder="BCI, OF, article ou client" aria-label="Recherche globale" autocomplete="off"><kbd>/</kbd><div id="resultats" hidden></div></div>
+      <button type="button" id="sync" title="Relire la feuille DONNE maintenant"><span></span></button>
+      <a id="cloche" class="b-ic" href="#/alertes"></a>
+      <button type="button" id="compte" aria-label="Mon compte"></button>
+    </header>
+    <main id="page" tabindex="-1"></main>
+  </div>
+</div>
+<div id="notifications" popover="manual" aria-live="polite"></div>
+<div id="impression"></div>
+<!-- GITHUB -->
+<script src="config.js"></script>
+<!-- /GITHUB -->
+<script src="app.js"></script>
+<!-- GITHUB -->
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { }); });</script>
+<!-- /GITHUB -->
+</body>
+</html>
